@@ -5,7 +5,7 @@
 - Tên nhóm: Team 73
 - Level và ca: L2, ca sáng (`class-a`)
 - Mã gói đề: `class-a-student`
-- URL fork: https://github.com/Nguyen-Quang-Tung-VN/K5-L23-Day22_Team73-OMS
+- URL fork: https://github.com/Nguyen-Quang-Tung-VN/K5-L23-Day22-Team73-OMS
 
 ## Thành viên
 
