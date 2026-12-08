@@ -1,38 +1,44 @@
 image,issue,status,reason,reviewer
-d22_wa08.jpg,Bản B before gán người lớn bên phải S3,fixed,Xem hông ở bệ ghế phải. Bản B after có person S5 tại 2e0451039b057f52-b1.,Codex (rà nháp cho thành viên C)
-d22_wa08.jpg,Bản B before chưa bật can_review cho trẻ S3,fixed,Người nhỏ ngồi ghế trẻ S3. Bản B after bật can_review tại 2e0451039b057f52-b3.,Codex (rà nháp cho thành viên C)
-d22_wa08.jpg,R_PENDING trên trẻ S3 ở bản B after,ignored,Cờ can_review cần giữ cho box trẻ đã xác định từ ảnh.,Codex (rà nháp cho thành viên C)
-d22_wa08.jpg,Pose trẻ S3 bất đồng trạng thái mũi và mắt phải ảnh,open,Đầu cúi và tóc che một phần mặt. Rà ID 1 và 2 trên ảnh gốc trước khi chốt visible hoặc occluded.,Codex (rà nháp cho thành viên C)
-d22_wa08.jpg,Pose người lớn S5 bất đồng phạm vi hai gối,open,B đặt ID 14 và 15 sát biên dưới. Hình chiếu đùi chưa cho thấy khớp gối đủ rõ. Đối chiếu trước khi chọn tọa độ hoặc outside.,Codex (rà nháp cho thành viên C)
-d22_wa09.jpg,Belt người S5 cần đối chiếu,confirmed,Bản B after gán not_fastened cho bfbfd55b1e3ce714-b2. Tư thế cúi che vùng dây vai–hông. Đề xuất unknown nếu không có bằng chứng dây.,Codex (rà nháp cho thành viên C)
-d22_wa09.jpg,Skeleton S5 chưa đủ phạm vi pose,confirmed,"Bản B after bfbfd55b1e3ce714-p1 có 5 điểm visible và ID 1–5 đều outside. Đề xuất bỏ skeleton, giữ ảnh trong Pose XML và giữ box OMS.",Codex (rà nháp cho thành viên C)
-d22_wa11.jpg,E_SEAT_LAYOUT ở prelabel người bên trái,fixed,Hông nằm trên bệ S3. Đã thay S1 bằng S3 trong box 865da63d190cf090-b1.,Codex (rà nháp cho thành viên C)
-d22_wa11.jpg,Prelabel thiếu người lớn ở bên phải,fixed,"Áo xanh, tay và hông của người thứ hai thấy ở S5. Bổ sung box 865da63d190cf090-b2 và giữ belt unknown vì vùng vai–hông chưa rõ.",Codex (rà nháp cho thành viên C)
-d22_wa11.jpg,Occluded ở hai box người,fixed,"Tay hoặc chân đi ra ngoài khung. Box OMS dừng tại biên ảnh, người không bị vật khác che ở phần biên đó.",Codex (rà nháp cho thành viên C)
-d22_wa12.jpg,E_SCHEMA thiếu belt ở người S3,fixed,Vùng thân tối và quay lệch. Điền unknown cho aa8c7f45444d6f79-b1.,Codex (rà nháp cho thành viên C)
-d22_wa12.jpg,Prelabel gọi hộp carton bên phải là person,fixed,Hai nắp gập màu nâu cho thấy hộp carton. Đổi thành item S5 ở aa8c7f45444d6f79-b2.,Codex (rà nháp cho thành viên C)
-d22_wa12.jpg,Occluded của người S3 khi bị cắt khung,fixed,"Box bám phần áo, tay và đầu nhìn thấy tới biên ảnh. Đã bỏ cờ che bởi vật cản.",Codex (rà nháp cho thành viên C)
-d22_wa13.jpg,Prelabel thiếu trẻ S3,fixed,"Thấy đầu và tay trẻ mặc đồ xanh trong ghế. Bổ sung a227a59d85cedf62-b1 age child, can_review true, belt unknown.",Codex (rà nháp cho thành viên C)
-d22_wa13.jpg,Box ghế S3 lấn ra nền ở phía trên và bên phải,fixed,Siết a227a59d85cedf62-b2 về phần tựa và mép ghế nhìn thấy. Giữ occluded vì trẻ che lòng ghế.,Codex (rà nháp cho thành viên C)
-d22_wa13.jpg,Cờ occluded của trẻ khi chân bị cắt bởi khung,fixed,Thân và tay trẻ thấy trên phần trong khung. Box dừng ở biên dưới và cờ occluded được bỏ.,Codex (rà nháp cho thành viên C)
-d22_wa13.jpg,Pose trẻ S3 khác trạng thái mắt phía xa,open,ID 3 ở mép khuôn mặt quay sang trái. Độ tối và góc nghiêng cần kiểm trước khi chốt visible.,Codex (rà nháp cho thành viên C)
-d22_wa13.jpg,R_PENDING ở box trẻ của C,ignored,Ảnh cho thấy trẻ trong ghế. Giữ can_review=true trên a227a59d85cedf62-b1 theo guideline.,Codex (rà nháp cho thành viên C)
-d22_wa14.jpg,R_DUP_SEAT ở prelabel trên S3,fixed,Ảnh có một người mặc áo xám. Loại box trùng và giữ 16596c5ce08d9d01-b1.,Codex (rà nháp cho thành viên C)
-d22_wa14.jpg,Occluded của người khi cắt khung,fixed,Tay và chân qua biên ảnh. Box đã chỉnh về phần nhìn thấy và bỏ cờ che bởi vật cản.,Codex (rà nháp cho thành viên C)
-d22_wa15.jpg,Tuổi và can_review của người S5,fixed,Người mặc áo xanh ngồi ghế trẻ. Đổi thành child và bật can_review trên 74ee075b719f8332-b2.,Codex (rà nháp cho thành viên C)
-d22_wa15.jpg,Thiếu ghế trẻ S5 và bất đồng mép trên,fixed,"Bổ sung 74ee075b719f8332-b3. Mép y≈210 là phần ghế trẻ, vùng gần y=158 thuộc tựa đầu cố định của xe.",Codex (rà nháp cho thành viên C)
-d22_wa15.jpg,Occluded của người lớn S3 khi cắt khung,fixed,"Ảnh thấy thân, tay và phần chân tới biên dưới. Box bám biên ảnh và bỏ cờ che bởi vật cản.",Codex (rà nháp cho thành viên C)
-d22_wa15.jpg,R_PENDING ở box trẻ của C,ignored,Ảnh cho thấy trẻ trong ghế. Giữ can_review=true trên 74ee075b719f8332-b2 theo guideline.,Codex (rà nháp cho thành viên C)
-d22_wa16.jpg,Prelabel gọi vật có quai trên S3 là person,fixed,"Thấy quai túi và thân túi, không có đầu hoặc chi người. Đổi thành item S3 ở 733b1d15820c5582-b1.",Codex (rà nháp cho thành viên C)
-d22_wa17.jpg,Prelabel thiếu trẻ trên ghế S3,fixed,"Đầu, tay và chân của trẻ áo xanh thấy trong ghế. Bổ sung 1de5b86e08166adf-b1 và bật can_review.",Codex (rà nháp cho thành viên C)
-d22_wa17.jpg,Occluded và cạnh phải của ghế trống S5,fixed,Ghế S5 trống và chạm biên dưới. Điều chỉnh box 1de5b86e08166adf-b3 theo mép đệm và bỏ cờ occluded.,Codex (rà nháp cho thành viên C)
-d22_wa17.jpg,R_PENDING ở box trẻ của C,ignored,Ảnh cho thấy trẻ trong ghế. Giữ can_review=true trên 1de5b86e08166adf-b1 theo guideline.,Codex (rà nháp cho thành viên C)
-d22_wa18.jpg,Prelabel thiếu trẻ nằm trong ghế S3,fixed,"Thấy đầu, tay và bộ đồ xanh bên trong ghế sơ sinh. Bổ sung a9386ad6dd959ee4-b1, bật can_review và giữ unknown ở belt.",Codex (rà nháp cho thành viên C)
-d22_wa18.jpg,R_PENDING ở box trẻ của C,ignored,Ảnh cho thấy trẻ trong ghế. Giữ can_review=true trên a9386ad6dd959ee4-b1 theo guideline.,Codex (rà nháp cho thành viên C)
-d22_wa19.jpg,Prelabel gọi ba lô S3 là person,fixed,"Quai, khóa kéo và thân ba lô có thể nhận biết trên ảnh. Đổi thành item ở d040befb22eec86a-b1.",Codex (rà nháp cho thành viên C)
-d22_wa19.jpg,E_SCHEMA thiếu belt ở người S5,fixed,Tay che phần thân trước. Dây yếm chạy trên áo chưa đủ căn cứ xác nhận dây an toàn. Điền belt unknown cho d040befb22eec86a-b2.,Codex (rà nháp cho thành viên C)
-d22_wa19.jpg,Occluded của người khi cắt khung,fixed,Thân người hiện rõ tới phần chân ra ngoài khung. Đặt box tới biên dưới và bỏ cờ vật cản.,Codex (rà nháp cho thành viên C)
-d22_wa20.jpg,Prelabel thiếu trẻ S5,fixed,"Trẻ mặc áo sọc ngồi ở ghế S5, thấy mặt, tay và chân. Bổ sung 693a2f20979fcd5f-b2 và bật can_review.",Codex (rà nháp cho thành viên C)
-d22_wa20.jpg,Occluded ở ghế trẻ trống S3,fixed,"Ghế S3 trống, phần đế cắt ở biên dưới. Đặt box tới biên ảnh và bỏ cờ vật cản.",Codex (rà nháp cho thành viên C)
-d22_wa20.jpg,Pose S5 bất đồng hông và gối trái ảnh,open,Bàn tay che vùng hông ID 13. Đối chiếu ID 15 tại chỗ gập ống quần để chốt vị trí đầu gối.,Codex (rà nháp cho thành viên C)
-d22_wa20.jpg,R_PENDING ở box trẻ của C,ignored,Ảnh cho thấy trẻ trong ghế. Giữ can_review=true trên 693a2f20979fcd5f-b2 theo guideline.,Codex (rà nháp cho thành viên C)
+d22_wa03.jpg,Pose người lớn S3 đặt mốc vai trái ảnh ID 7 lệch ra nền ghế và tai ID 4 đánh visible trên cổ,fixed,"Ảnh zoom cho thấy người S3 cúi sát cửa trái, tai phải ảnh bị tóc che và vai trái ảnh khuất sau cổ. Đã chỉnh ID 4 về (150.00, 370.00) occluded và ID 7 về (195.00, 370.00) occluded; giữ 6 điểm visible đạt IN_SCOPE.",Đỗ Quốc Học
+d22_wa04.jpg,Box child_seat S3 đặt occluded=0 dù có trẻ ngồi bên trong che lòng ghế,fixed,"Trẻ ngồi trong ghế che phần lòng ghế S3. Đã bật occluded=1 trên 7fceb871ac636a18-b2 để thống nhất với các ảnh ghế có trẻ khác.",Đỗ Quốc Học
+d22_wa04.jpg,R_PENDING trên trẻ S3 trong bản after,ignored,"Trẻ ngồi rõ trên ghế trẻ S3. Giữ can_review=true trên 7fceb871ac636a18-b1 theo guideline.",Đỗ Quốc Học
+d22_wa05.jpg,Bản before gán nhầm ghế trẻ sơ sinh có em bé ở S3 thành một box item,fixed,"Ảnh gốc rất tối; sau khi tăng sáng thấy rõ ghế sơ sinh ngược chiều và trẻ sơ sinh mặc đồ hồng, đi tất trắng ở S3. Đã xóa box item và bổ sung person child ccd364e53932983f-b1 (can_review=true, belt=unknown, occluded=1) cùng child_seat ccd364e53932983f-b2 (occluded=1).",Đỗ Quốc Học
+d22_wa05.jpg,R_PENDING trên trẻ sơ sinh S3 trong bản after,ignored,"Trẻ sơ sinh nằm trong ghế sơ sinh S3 đã xác nhận sau tăng sáng. Giữ can_review=true trên ccd364e53932983f-b1 theo guideline.",Đỗ Quốc Học
+d22_wa05.jpg,Trẻ sơ sinh S3 không đủ phạm vi Pose 17,confirmed,"Vùng đầu và thân trên của trẻ ở S3 tối gần như đen hoàn toàn (90% pixel vùng đầu <= 2/255), không đủ căn cứ định vị mốc mặt ID 1–5 và dưới 6 điểm visible. Không vẽ skeleton, giữ thẻ ảnh d22_wa05.jpg trong exports/after/pose.xml và giữ đầy đủ box OMS.",Đỗ Quốc Học
+d22_wa08.jpg,Bản B before gán người lớn bên phải S3 gây R_DUP_SEAT,fixed,"Hông người lớn nằm trên bệ ghế phải. Bản after đã chuyển thành person S5 tại 2e0451039b057f52-b1.",Đỗ Quốc Học
+d22_wa08.jpg,Bản B before chưa bật can_review cho trẻ S3 gây R_CHILD_REVIEW_FLAG,fixed,"Người nhỏ ngồi ghế trẻ S3. Bản after đã bật can_review=true tại 2e0451039b057f52-b3.",Đỗ Quốc Học
+d22_wa08.jpg,R_PENDING trên trẻ S3 ở bản after,ignored,"Cờ can_review cần giữ cho box trẻ đã xác định từ ảnh tại 2e0451039b057f52-b3.",Đỗ Quốc Học
+d22_wa08.jpg,Pose trẻ S3 bất đồng trạng thái mặt và vị trí hông giữa B và C,fixed,"Zoom ảnh cho thấy tóc mái che mũi ID 1 và mắt phải ảnh ID 2, tai trái ảnh ID 5 khuất hẳn, còn ID 12 của B lệch ra viền ghế. Đã chỉnh ID 1, 2, 12, 13 thành occluded (chỉnh ID 12 về 304,408) và ID 5 thành outside; giữ 10 điểm visible đạt IN_SCOPE.",Đỗ Quốc Học
+d22_wa08.jpg,Pose người lớn S5 bất đồng phạm vi hai gối ID 14 và 15 giữa B và C,fixed,"Zoom sát biên dưới cho thấy vùng cong đầu gối của hai đùi vẫn nằm trong khung tại y≈615–618 trước biên y=640. Chốt giữ tọa độ của B (787.69,614.85) và (696.10,618.36) visible, còn cổ chân ID 16–17 giữ outside.",Đỗ Quốc Học
+d22_wa09.jpg,Belt người S5 gán not_fastened khi tư thế cúi che vùng ngực vai–hông,fixed,"Người S5 cúi gập về phía cửa phải nên vùng thân trước để xác nhận dây chéo vai–hông bị che. Đã đổi belt trên bfbfd55b1e3ce714-b2 sang unknown thống nhất với wa11 S5 và wa12 S3.",Đỗ Quốc Học
+d22_wa09.jpg,Skeleton S5 ở bản before không đạt phạm vi pose (OUT_OF_SCOPE),fixed,"Bản before bfbfd55b1e3ce714-p1 chỉ có 5 điểm visible, toàn bộ ID 1–5 outside và ID 10 đặt nhầm lên bệ cửa. Ảnh gốc cho thấy mặt quay ra ngoài mép phải và dưới 6 điểm visible. Đã loại skeleton khỏi exports/after/pose.xml, giữ thẻ ảnh d22_wa09.jpg và giữ nguyên box OMS.",Đỗ Quốc Học
+d22_wa11.jpg,E_SEAT_LAYOUT ở prelabel người bên trái gán S1,fixed,"Hông nằm trên bệ S3. Đã thay S1 bằng S3 trong box 865da63d190cf090-b1.",Đỗ Quốc Học
+d22_wa11.jpg,Prelabel thiếu người lớn ở bên phải S5,fixed,"Áo xanh, tay và hông của người thứ hai thấy ở S5. Bổ sung box 865da63d190cf090-b2 và giữ belt unknown vì vùng vai–hông chưa rõ.",Đỗ Quốc Học
+d22_wa11.jpg,Cờ occluded ở hai box người bị cắt biên ảnh,fixed,"Tay hoặc chân đi ra ngoài khung nhưng không bị vật cản che trong vùng nhìn thấy. Đã bỏ cờ occluded=1 ở hai box người.",Đỗ Quốc Học
+d22_wa12.jpg,E_SCHEMA thiếu belt ở người S3 trong prelabel,fixed,"Vùng thân tối và quay lệch. Điền belt unknown cho aa8c7f45444d6f79-b1.",Đỗ Quốc Học
+d22_wa12.jpg,Prelabel gọi hộp carton bên phải là person,fixed,"Hai nắp gập màu nâu cho thấy hộp carton. Đổi thành item S5 ở aa8c7f45444d6f79-b2.",Đỗ Quốc Học
+d22_wa12.jpg,Cờ occluded của người S3 khi bị cắt biên khung,fixed,"Box bám phần áo, tay và đầu nhìn thấy tới biên ảnh. Đã bỏ cờ occluded.",Đỗ Quốc Học
+d22_wa13.jpg,Prelabel thiếu trẻ S3 trong ghế sơ sinh,fixed,"Thấy đầu và tay trẻ mặc đồ xanh trong ghế. Bổ sung a227a59d85cedf62-b1 age=child, can_review=true, belt=unknown.",Đỗ Quốc Học
+d22_wa13.jpg,Box ghế S3 lấn ra nền ở phía trên và bên phải,fixed,"Siết a227a59d85cedf62-b2 về phần tựa và mép ghế nhìn thấy. Giữ occluded=1 vì trẻ che lòng ghế.",Đỗ Quốc Học
+d22_wa13.jpg,Cờ occluded của trẻ khi chân sát biên dưới,fixed,"Thân và tay trẻ thấy rõ trong khung. Box dừng tại biên dưới và bỏ cờ occluded.",Đỗ Quốc Học
+d22_wa13.jpg,Pose trẻ S3 bất đồng trạng thái mắt trái ảnh ID 3 giữa B và C,fixed,"Đầu trẻ xoay nghiêng sang trái nên mắt trái ảnh ở sát viền bóng tối chưa rõ đồng tử. Chốt giữ tọa độ (251.21, 423.40) và đổi ID 3 sang occluded.",Đỗ Quốc Học
+d22_wa13.jpg,R_PENDING ở box trẻ S3 bản after,ignored,"Ảnh cho thấy trẻ trong ghế. Giữ can_review=true trên a227a59d85cedf62-b1 theo guideline.",Đỗ Quốc Học
+d22_wa14.jpg,R_DUP_SEAT ở prelabel trên S3 do hai box trùng nhau,fixed,"Ảnh chỉ có một người mặc áo xám. Loại box trùng và giữ 16596c5ce08d9d01-b1.",Đỗ Quốc Học
+d22_wa14.jpg,Cờ occluded của người S3 khi cắt khung,fixed,"Tay và chân qua biên ảnh, không bị vật cản che. Chỉnh box tới biên ảnh và bỏ cờ occluded.",Đỗ Quốc Học
+d22_wa15.jpg,Prelabel gán sai tuổi người S5 thành adult và tắt can_review,fixed,"Người mặc áo xanh ngồi ghế trẻ S5. Đổi thành child và bật can_review=true trên 74ee075b719f8332-b2.",Đỗ Quốc Học
+d22_wa15.jpg,Prelabel thiếu ghế trẻ S5 và bất đồng mép trên giữa B và C,fixed,"Bổ sung 74ee075b719f8332-b3 từ mép y=210 (loại phần y≈158 thuộc tựa đầu cố định của xe).",Đỗ Quốc Học
+d22_wa15.jpg,Cờ occluded của người lớn S3 khi cắt khung,fixed,"Ảnh thấy rõ thân, tay và phần chân tới biên dưới. Box bám biên ảnh và bỏ cờ occluded.",Đỗ Quốc Học
+d22_wa15.jpg,R_PENDING ở box trẻ S5 bản after,ignored,"Ảnh cho thấy trẻ trong ghế. Giữ can_review=true trên 74ee075b719f8332-b2 theo guideline.",Đỗ Quốc Học
+d22_wa16.jpg,Prelabel gọi túi xách trên S3 là person,fixed,"Thấy quai túi và thân túi, không có người. Đổi thành item S3 ở 733b1d15820c5582-b1.",Đỗ Quốc Học
+d22_wa17.jpg,Prelabel thiếu trẻ trên ghế S3,fixed,"Đầu, tay và chân trẻ áo xanh thấy rõ trong ghế. Bổ sung 1de5b86e08166adf-b1 và bật can_review=true.",Đỗ Quốc Học
+d22_wa17.jpg,Cờ occluded và cạnh phải của ghế trống S5,fixed,"Ghế S5 trống và chạm biên dưới. Điều chỉnh 1de5b86e08166adf-b3 theo mép đệm và bỏ cờ occluded.",Đỗ Quốc Học
+d22_wa17.jpg,R_PENDING ở box trẻ S3 bản after,ignored,"Ảnh cho thấy trẻ trong ghế. Giữ can_review=true trên 1de5b86e08166adf-b1 theo guideline.",Đỗ Quốc Học
+d22_wa18.jpg,Prelabel thiếu trẻ nằm trong ghế sơ sinh S3,fixed,"Thấy đầu, tay và bộ đồ xanh trong ghế sơ sinh. Bổ sung a9386ad6dd959ee4-b1, bật can_review=true và giữ belt unknown.",Đỗ Quốc Học
+d22_wa18.jpg,R_PENDING ở box trẻ S3 bản after,ignored,"Ảnh cho thấy trẻ trong ghế sơ sinh. Giữ can_review=true trên a9386ad6dd959ee4-b1 theo guideline.",Đỗ Quốc Học
+d22_wa19.jpg,Prelabel gọi ba lô S3 là person,fixed,"Quai, khóa kéo và thân ba lô rõ trên ảnh. Đổi thành item S3 ở d040befb22eec86a-b1.",Đỗ Quốc Học
+d22_wa19.jpg,E_SCHEMA thiếu belt ở người S5 trong prelabel,fixed,"Tay che phần thân trước và dây yếm áo không phải dây an toàn. Điền belt unknown cho d040befb22eec86a-b2.",Đỗ Quốc Học
+d22_wa19.jpg,Cờ occluded của người S5 khi cắt khung,fixed,"Thân người hiện rõ tới phần chân ra ngoài khung. Đặt box tới biên dưới và bỏ cờ occluded.",Đỗ Quốc Học
+d22_wa20.jpg,Prelabel thiếu trẻ S5 trên ghế trẻ,fixed,"Trẻ mặc áo sọc ngồi ghế S5, thấy rõ mặt, tay và chân. Bổ sung 693a2f20979fcd5f-b2 và bật can_review=true.",Đỗ Quốc Học
+d22_wa20.jpg,Cờ occluded ở ghế trẻ trống S3,fixed,"Ghế S3 trống, phần đế cắt ở biên dưới. Đặt box tới biên ảnh và bỏ cờ occluded.",Đỗ Quốc Học
+d22_wa20.jpg,Pose trẻ S5 bất đồng hông trái ảnh ID 13 và gối trái ảnh ID 15 giữa B và C,fixed,"Zoom cho thấy tay trái che vùng khớp hông ID 13 nhưng nếp gấp đầu gối trái ảnh đúng tại vị trí của B (649.76,448.93). Đã chỉnh ID 13 về (640.00, 420.00) occluded và giữ ID 15 của B visible.",Đỗ Quốc Học
+d22_wa20.jpg,R_PENDING ở box trẻ S5 bản after,ignored,"Ảnh cho thấy trẻ trong ghế. Giữ can_review=true trên 693a2f20979fcd5f-b2 theo guideline.",Đỗ Quốc Học

@@ -38,12 +38,18 @@
       <attribute name="belt">not_fastened</attribute>
       <attribute name="can_review">true</attribute>
     </box>
-    <box label="child_seat" source="manual" occluded="0" xtl="0.05" ytl="174.12" xbr="393.30" ybr="639.51" z_order="0">
+    <box label="child_seat" source="manual" occluded="1" xtl="0.05" ytl="174.12" xbr="393.30" ybr="639.51" z_order="0">
       <attribute name="seat">S3</attribute>
     </box>
   </image>
   <image id="4" name="d22_wa05.jpg" width="960" height="640">
-    <box label="item" source="manual" occluded="1" xtl="203.55" ytl="369.00" xbr="386.45" ybr="574.19" z_order="0">
+    <box label="person" source="manual" occluded="1" xtl="168.00" ytl="384.00" xbr="348.00" ybr="595.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">child</attribute>
+      <attribute name="belt">unknown</attribute>
+      <attribute name="can_review">true</attribute>
+    </box>
+    <box label="child_seat" source="manual" occluded="1" xtl="0.00" ytl="360.00" xbr="387.00" ybr="640.00" z_order="0">
       <attribute name="seat">S3</attribute>
     </box>
   </image>
@@ -81,7 +87,7 @@
     <box label="person" source="manual" occluded="0" xtl="507.99" ytl="258.71" xbr="960.00" ybr="640.00" z_order="0">
       <attribute name="seat">S5</attribute>
       <attribute name="age">adult</attribute>
-      <attribute name="belt">not_fastened</attribute>
+      <attribute name="belt">unknown</attribute>
       <attribute name="can_review">false</attribute>
     </box>
   </image>
