@@ -1,0 +1,1423 @@
+{
+  "scope": "Independent comparison. Neither annotator is gold.",
+  "oms": [
+    {
+      "image": "d22_wa08.jpg",
+      "pairs": [
+        {
+          "C": {
+            "annotation_uid": "2e0451039b057f52-b3",
+            "label": "person",
+            "bbox": [
+              528.0,
+              94.0,
+              960.0,
+              640.0
+            ],
+            "seat": "S5",
+            "age": "adult",
+            "belt": "not_fastened",
+            "can_review": false,
+            "occluded": false
+          },
+          "B": {
+            "annotation_uid": "2e0451039b057f52-b3",
+            "label": "person",
+            "bbox": [
+              531.12,
+              94.73,
+              960.0,
+              640.0
+            ],
+            "seat": "S3",
+            "age": "adult",
+            "belt": "not_fastened",
+            "can_review": false,
+            "occluded": false
+          },
+          "iou": 0.9915,
+          "attributes": {
+            "seat": [
+              "S5",
+              "S3"
+            ]
+          }
+        },
+        {
+          "C": {
+            "annotation_uid": "2e0451039b057f52-b2",
+            "label": "child_seat",
+            "bbox": [
+              135.0,
+              209.0,
+              405.0,
+              640.0
+            ],
+            "seat": "S3",
+            "age": null,
+            "belt": null,
+            "can_review": null,
+            "occluded": true
+          },
+          "B": {
+            "annotation_uid": "2e0451039b057f52-b1",
+            "label": "child_seat",
+            "bbox": [
+              135.7,
+              212.32,
+              402.87,
+              640.0
+            ],
+            "seat": "S3",
+            "age": null,
+            "belt": null,
+            "can_review": null,
+            "occluded": true
+          },
+          "iou": 0.9819,
+          "attributes": {}
+        },
+        {
+          "C": {
+            "annotation_uid": "2e0451039b057f52-b1",
+            "label": "person",
+            "bbox": [
+              96.0,
+              247.0,
+              357.0,
+              556.0
+            ],
+            "seat": "S3",
+            "age": "child",
+            "belt": "not_fastened",
+            "can_review": true,
+            "occluded": false
+          },
+          "B": {
+            "annotation_uid": "2e0451039b057f52-b2",
+            "label": "person",
+            "bbox": [
+              93.14,
+              250.57,
+              357.55,
+              558.55
+            ],
+            "seat": "S3",
+            "age": "child",
+            "belt": "not_fastened",
+            "can_review": false,
+            "occluded": false
+          },
+          "iou": 0.9679,
+          "attributes": {
+            "can_review": [
+              true,
+              false
+            ]
+          }
+        }
+      ],
+      "C_only": [],
+      "B_only": []
+    },
+    {
+      "image": "d22_wa11.jpg",
+      "pairs": [
+        {
+          "C": {
+            "annotation_uid": "865da63d190cf090-b1",
+            "label": "person",
+            "bbox": [
+              0.0,
+              83.0,
+              398.0,
+              639.0
+            ],
+            "seat": "S3",
+            "age": "adult",
+            "belt": "not_fastened",
+            "can_review": false,
+            "occluded": true
+          },
+          "B": {
+            "annotation_uid": "865da63d190cf090-b1",
+            "label": "person",
+            "bbox": [
+              0.0,
+              82.8,
+              398.05,
+              640.0
+            ],
+            "seat": "S3",
+            "age": "adult",
+            "belt": "not_fastened",
+            "can_review": false,
+            "occluded": false
+          },
+          "iou": 0.9977,
+          "attributes": {
+            "occluded": [
+              true,
+              false
+            ]
+          }
+        },
+        {
+          "C": {
+            "annotation_uid": "865da63d190cf090-b2",
+            "label": "person",
+            "bbox": [
+              553.0,
+              204.0,
+              960.0,
+              639.0
+            ],
+            "seat": "S5",
+            "age": "adult",
+            "belt": "unknown",
+            "can_review": false,
+            "occluded": true
+          },
+          "B": {
+            "annotation_uid": "865da63d190cf090-b2",
+            "label": "person",
+            "bbox": [
+              553.4,
+              202.06,
+              960.0,
+              640.0
+            ],
+            "seat": "S5",
+            "age": "adult",
+            "belt": "not_fastened",
+            "can_review": false,
+            "occluded": false
+          },
+          "iou": 0.9923,
+          "attributes": {
+            "belt": [
+              "unknown",
+              "not_fastened"
+            ],
+            "occluded": [
+              true,
+              false
+            ]
+          }
+        }
+      ],
+      "C_only": [],
+      "B_only": []
+    },
+    {
+      "image": "d22_wa13.jpg",
+      "pairs": [
+        {
+          "C": {
+            "annotation_uid": "a227a59d85cedf62-b1",
+            "label": "person",
+            "bbox": [
+              118.0,
+              383.0,
+              325.0,
+              639.0
+            ],
+            "seat": "S3",
+            "age": "child",
+            "belt": "unknown",
+            "can_review": true,
+            "occluded": true
+          },
+          "B": {
+            "annotation_uid": "a227a59d85cedf62-b1",
+            "label": "person",
+            "bbox": [
+              115.6,
+              382.83,
+              324.3,
+              640.0
+            ],
+            "seat": "S3",
+            "age": "child",
+            "belt": "not_fastened",
+            "can_review": false,
+            "occluded": false
+          },
+          "iou": 0.9807,
+          "attributes": {
+            "belt": [
+              "unknown",
+              "not_fastened"
+            ],
+            "can_review": [
+              true,
+              false
+            ],
+            "occluded": [
+              true,
+              false
+            ]
+          }
+        },
+        {
+          "C": {
+            "annotation_uid": "a227a59d85cedf62-b3",
+            "label": "item",
+            "bbox": [
+              577.0,
+              312.0,
+              821.0,
+              524.0
+            ],
+            "seat": "S5",
+            "age": null,
+            "belt": null,
+            "can_review": null,
+            "occluded": false
+          },
+          "B": {
+            "annotation_uid": "a227a59d85cedf62-b2",
+            "label": "item",
+            "bbox": [
+              576.78,
+              310.04,
+              824.4,
+              524.81
+            ],
+            "seat": "S5",
+            "age": null,
+            "belt": null,
+            "can_review": null,
+            "occluded": false
+          },
+          "iou": 0.9727,
+          "attributes": {}
+        },
+        {
+          "C": {
+            "annotation_uid": "a227a59d85cedf62-b2",
+            "label": "child_seat",
+            "bbox": [
+              69.0,
+              329.0,
+              387.0,
+              639.0
+            ],
+            "seat": "S3",
+            "age": null,
+            "belt": null,
+            "can_review": null,
+            "occluded": true
+          },
+          "B": {
+            "annotation_uid": "a227a59d85cedf62-b3",
+            "label": "child_seat",
+            "bbox": [
+              68.56,
+              339.68,
+              376.84,
+              640.0
+            ],
+            "seat": "S3",
+            "age": null,
+            "belt": null,
+            "can_review": null,
+            "occluded": true
+          },
+          "iou": 0.9305,
+          "attributes": {}
+        }
+      ],
+      "C_only": [],
+      "B_only": []
+    },
+    {
+      "image": "d22_wa15.jpg",
+      "pairs": [
+        {
+          "C": {
+            "annotation_uid": "74ee075b719f8332-b1",
+            "label": "person",
+            "bbox": [
+              0.0,
+              99.0,
+              424.0,
+              639.0
+            ],
+            "seat": "S3",
+            "age": "adult",
+            "belt": "not_fastened",
+            "can_review": false,
+            "occluded": true
+          },
+          "B": {
+            "annotation_uid": "74ee075b719f8332-b1",
+            "label": "person",
+            "bbox": [
+              0.0,
+              99.21,
+              426.2,
+              640.0
+            ],
+            "seat": "S3",
+            "age": "adult",
+            "belt": "not_fastened",
+            "can_review": false,
+            "occluded": false
+          },
+          "iou": 0.9926,
+          "attributes": {
+            "occluded": [
+              true,
+              false
+            ]
+          }
+        },
+        {
+          "C": {
+            "annotation_uid": "74ee075b719f8332-b2",
+            "label": "person",
+            "bbox": [
+              600.0,
+              230.0,
+              814.0,
+              569.0
+            ],
+            "seat": "S5",
+            "age": "child",
+            "belt": "not_fastened",
+            "can_review": true,
+            "occluded": false
+          },
+          "B": {
+            "annotation_uid": "74ee075b719f8332-b2",
+            "label": "person",
+            "bbox": [
+              603.77,
+              230.93,
+              818.75,
+              573.0
+            ],
+            "seat": "S5",
+            "age": "child",
+            "belt": "not_fastened",
+            "can_review": false,
+            "occluded": false
+          },
+          "iou": 0.9475,
+          "attributes": {
+            "can_review": [
+              true,
+              false
+            ]
+          }
+        },
+        {
+          "C": {
+            "annotation_uid": "74ee075b719f8332-b3",
+            "label": "child_seat",
+            "bbox": [
+              551.0,
+              210.0,
+              824.0,
+              639.0
+            ],
+            "seat": "S5",
+            "age": null,
+            "belt": null,
+            "can_review": null,
+            "occluded": true
+          },
+          "B": {
+            "annotation_uid": "74ee075b719f8332-b3",
+            "label": "child_seat",
+            "bbox": [
+              550.42,
+              158.0,
+              828.17,
+              632.65
+            ],
+            "seat": "S5",
+            "age": null,
+            "belt": null,
+            "can_review": null,
+            "occluded": true
+          },
+          "iou": 0.8639,
+          "attributes": {}
+        }
+      ],
+      "C_only": [],
+      "B_only": []
+    },
+    {
+      "image": "d22_wa17.jpg",
+      "pairs": [
+        {
+          "C": {
+            "annotation_uid": "1de5b86e08166adf-b2",
+            "label": "child_seat",
+            "bbox": [
+              137.0,
+              210.0,
+              402.0,
+              639.0
+            ],
+            "seat": "S3",
+            "age": null,
+            "belt": null,
+            "can_review": null,
+            "occluded": true
+          },
+          "B": {
+            "annotation_uid": "1de5b86e08166adf-b2",
+            "label": "child_seat",
+            "bbox": [
+              136.51,
+              209.61,
+              405.72,
+              640.0
+            ],
+            "seat": "S3",
+            "age": null,
+            "belt": null,
+            "can_review": null,
+            "occluded": true
+          },
+          "iou": 0.9812,
+          "attributes": {}
+        },
+        {
+          "C": {
+            "annotation_uid": "1de5b86e08166adf-b1",
+            "label": "person",
+            "bbox": [
+              119.0,
+              235.0,
+              367.0,
+              583.0
+            ],
+            "seat": "S3",
+            "age": "child",
+            "belt": "not_fastened",
+            "can_review": true,
+            "occluded": false
+          },
+          "B": {
+            "annotation_uid": "1de5b86e08166adf-b3",
+            "label": "person",
+            "bbox": [
+              122.81,
+              235.38,
+              368.43,
+              586.64
+            ],
+            "seat": "S3",
+            "age": "child",
+            "belt": "not_fastened",
+            "can_review": false,
+            "occluded": false
+          },
+          "iou": 0.968,
+          "attributes": {
+            "can_review": [
+              true,
+              false
+            ]
+          }
+        },
+        {
+          "C": {
+            "annotation_uid": "1de5b86e08166adf-b3",
+            "label": "child_seat",
+            "bbox": [
+              562.0,
+              173.0,
+              915.0,
+              639.0
+            ],
+            "seat": "S5",
+            "age": null,
+            "belt": null,
+            "can_review": null,
+            "occluded": true
+          },
+          "B": {
+            "annotation_uid": "1de5b86e08166adf-b1",
+            "label": "child_seat",
+            "bbox": [
+              567.68,
+              174.6,
+              919.18,
+              640.0
+            ],
+            "seat": "S5",
+            "age": null,
+            "belt": null,
+            "can_review": null,
+            "occluded": false
+          },
+          "iou": 0.9671,
+          "attributes": {
+            "occluded": [
+              true,
+              false
+            ]
+          }
+        }
+      ],
+      "C_only": [],
+      "B_only": []
+    }
+  ],
+  "pose": [
+    {
+      "image": "d22_wa08.jpg",
+      "seat": "S3",
+      "C_count": 1,
+      "B_count": 1,
+      "results": {
+        "state_accuracy": 0.6470588235294118,
+        "state_support": 17,
+        "visible_pck": 0.2222222222222222,
+        "visible_support": 9,
+        "occluded_pck": 0.8571428571428571,
+        "occluded_support": 7
+      },
+      "differences": [
+        {
+          "id": 15,
+          "C": {
+            "id": 15,
+            "state": "visible",
+            "x": 218.0,
+            "y": 450.0
+          },
+          "B": {
+            "id": 15,
+            "state": "visible",
+            "x": 211.57,
+            "y": 436.68
+          },
+          "pixel_delta": 13.319999999999993
+        },
+        {
+          "id": 1,
+          "C": {
+            "id": 1,
+            "state": "occluded",
+            "x": 271.0,
+            "y": 330.0
+          },
+          "B": {
+            "id": 1,
+            "state": "visible",
+            "x": 269.3,
+            "y": 338.19
+          },
+          "pixel_delta": 8.189999999999998
+        },
+        {
+          "id": 2,
+          "C": {
+            "id": 2,
+            "state": "occluded",
+            "x": 282.0,
+            "y": 320.0
+          },
+          "B": {
+            "id": 2,
+            "state": "visible",
+            "x": 280.97,
+            "y": 326.67
+          },
+          "pixel_delta": 6.670000000000016
+        },
+        {
+          "id": 5,
+          "C": {
+            "id": 5,
+            "state": "outside",
+            "x": null,
+            "y": null
+          },
+          "B": {
+            "id": 5,
+            "state": "occluded",
+            "x": 244.97,
+            "y": 321.64
+          },
+          "pixel_delta": null
+        },
+        {
+          "id": 8,
+          "C": {
+            "id": 8,
+            "state": "visible",
+            "x": 344.0,
+            "y": 377.0
+          },
+          "B": {
+            "id": 8,
+            "state": "visible",
+            "x": 349.35,
+            "y": 374.48
+          },
+          "pixel_delta": 5.350000000000023
+        },
+        {
+          "id": 9,
+          "C": {
+            "id": 9,
+            "state": "occluded",
+            "x": 233.0,
+            "y": 367.0
+          },
+          "B": {
+            "id": 9,
+            "state": "visible",
+            "x": 239.47,
+            "y": 381.89
+          },
+          "pixel_delta": 14.889999999999986
+        },
+        {
+          "id": 10,
+          "C": {
+            "id": 10,
+            "state": "visible",
+            "x": 291.0,
+            "y": 408.0
+          },
+          "B": {
+            "id": 10,
+            "state": "visible",
+            "x": 299.27,
+            "y": 401.48
+          },
+          "pixel_delta": 8.269999999999982
+        },
+        {
+          "id": 11,
+          "C": {
+            "id": 11,
+            "state": "visible",
+            "x": 245.0,
+            "y": 350.0
+          },
+          "B": {
+            "id": 11,
+            "state": "visible",
+            "x": 235.45,
+            "y": 346.09
+          },
+          "pixel_delta": 9.550000000000011
+        },
+        {
+          "id": 12,
+          "C": {
+            "id": 12,
+            "state": "occluded",
+            "x": 304.0,
+            "y": 408.0
+          },
+          "B": {
+            "id": 12,
+            "state": "visible",
+            "x": 328.65,
+            "y": 404.08
+          },
+          "pixel_delta": 24.649999999999977
+        },
+        {
+          "id": 13,
+          "C": {
+            "id": 13,
+            "state": "occluded",
+            "x": 250.0,
+            "y": 408.0
+          },
+          "B": {
+            "id": 13,
+            "state": "visible",
+            "x": 258.07,
+            "y": 399.33
+          },
+          "pixel_delta": 8.670000000000016
+        },
+        {
+          "id": 14,
+          "C": {
+            "id": 14,
+            "state": "visible",
+            "x": 302.0,
+            "y": 461.0
+          },
+          "B": {
+            "id": 14,
+            "state": "visible",
+            "x": 294.59,
+            "y": 432.1
+          },
+          "pixel_delta": 28.899999999999977
+        },
+        {
+          "id": 16,
+          "C": {
+            "id": 16,
+            "state": "visible",
+            "x": 281.0,
+            "y": 505.0
+          },
+          "B": {
+            "id": 16,
+            "state": "visible",
+            "x": 289.78,
+            "y": 502.72
+          },
+          "pixel_delta": 8.779999999999973
+        },
+        {
+          "id": 17,
+          "C": {
+            "id": 17,
+            "state": "visible",
+            "x": 145.0,
+            "y": 512.0
+          },
+          "B": {
+            "id": 17,
+            "state": "visible",
+            "x": 154.4,
+            "y": 511.72
+          },
+          "pixel_delta": 9.400000000000006
+        }
+      ]
+    },
+    {
+      "image": "d22_wa08.jpg",
+      "seat": "S5",
+      "C_count": 1,
+      "B_count": 1,
+      "results": {
+        "state_accuracy": 0.7058823529411765,
+        "state_support": 17,
+        "visible_pck": 0.3,
+        "visible_support": 10,
+        "occluded_pck": 0.5,
+        "occluded_support": 2
+      },
+      "differences": [
+        {
+          "id": 1,
+          "C": {
+            "id": 1,
+            "state": "visible",
+            "x": 785.0,
+            "y": 241.0
+          },
+          "B": {
+            "id": 1,
+            "state": "visible",
+            "x": 772.94,
+            "y": 246.61
+          },
+          "pixel_delta": 12.059999999999945
+        },
+        {
+          "id": 4,
+          "C": {
+            "id": 4,
+            "state": "outside",
+            "x": null,
+            "y": null
+          },
+          "B": {
+            "id": 4,
+            "state": "occluded",
+            "x": 816.88,
+            "y": 213.86
+          },
+          "pixel_delta": null
+        },
+        {
+          "id": 6,
+          "C": {
+            "id": 6,
+            "state": "visible",
+            "x": 794.0,
+            "y": 279.0
+          },
+          "B": {
+            "id": 6,
+            "state": "visible",
+            "x": 791.52,
+            "y": 300.71
+          },
+          "pixel_delta": 21.70999999999998
+        },
+        {
+          "id": 7,
+          "C": {
+            "id": 7,
+            "state": "visible",
+            "x": 600.0,
+            "y": 288.0
+          },
+          "B": {
+            "id": 7,
+            "state": "visible",
+            "x": 594.98,
+            "y": 288.98
+          },
+          "pixel_delta": 5.019999999999982
+        },
+        {
+          "id": 8,
+          "C": {
+            "id": 8,
+            "state": "visible",
+            "x": 818.0,
+            "y": 407.0
+          },
+          "B": {
+            "id": 8,
+            "state": "visible",
+            "x": 791.19,
+            "y": 399.17
+          },
+          "pixel_delta": 26.809999999999945
+        },
+        {
+          "id": 9,
+          "C": {
+            "id": 9,
+            "state": "visible",
+            "x": 550.0,
+            "y": 434.0
+          },
+          "B": {
+            "id": 9,
+            "state": "visible",
+            "x": 543.74,
+            "y": 410.89
+          },
+          "pixel_delta": 23.110000000000014
+        },
+        {
+          "id": 10,
+          "C": {
+            "id": 10,
+            "state": "visible",
+            "x": 870.0,
+            "y": 517.0
+          },
+          "B": {
+            "id": 10,
+            "state": "visible",
+            "x": 883.14,
+            "y": 507.79
+          },
+          "pixel_delta": 13.139999999999986
+        },
+        {
+          "id": 11,
+          "C": {
+            "id": 11,
+            "state": "visible",
+            "x": 579.0,
+            "y": 531.0
+          },
+          "B": {
+            "id": 11,
+            "state": "visible",
+            "x": 572.52,
+            "y": 525.37
+          },
+          "pixel_delta": 6.480000000000018
+        },
+        {
+          "id": 12,
+          "C": {
+            "id": 12,
+            "state": "occluded",
+            "x": 708.0,
+            "y": 473.0
+          },
+          "B": {
+            "id": 12,
+            "state": "visible",
+            "x": 708.85,
+            "y": 451.13
+          },
+          "pixel_delta": 21.870000000000005
+        },
+        {
+          "id": 13,
+          "C": {
+            "id": 13,
+            "state": "occluded",
+            "x": 625.0,
+            "y": 466.0
+          },
+          "B": {
+            "id": 13,
+            "state": "visible",
+            "x": 612.02,
+            "y": 453.48
+          },
+          "pixel_delta": 12.980000000000018
+        },
+        {
+          "id": 14,
+          "C": {
+            "id": 14,
+            "state": "outside",
+            "x": null,
+            "y": null
+          },
+          "B": {
+            "id": 14,
+            "state": "visible",
+            "x": 787.69,
+            "y": 614.85
+          },
+          "pixel_delta": null
+        },
+        {
+          "id": 15,
+          "C": {
+            "id": 15,
+            "state": "outside",
+            "x": null,
+            "y": null
+          },
+          "B": {
+            "id": 15,
+            "state": "visible",
+            "x": 696.1,
+            "y": 618.36
+          },
+          "pixel_delta": null
+        }
+      ]
+    },
+    {
+      "image": "d22_wa13.jpg",
+      "seat": "S3",
+      "C_count": 1,
+      "B_count": 1,
+      "results": {
+        "state_accuracy": 0.7647058823529411,
+        "state_support": 17,
+        "visible_pck": 0.23076923076923078,
+        "visible_support": 13,
+        "occluded_pck": 0.5,
+        "occluded_support": 2
+      },
+      "differences": [
+        {
+          "id": 15,
+          "C": {
+            "id": 15,
+            "state": "visible",
+            "x": 203.0,
+            "y": 572.0
+          },
+          "B": {
+            "id": 15,
+            "state": "visible",
+            "x": 197.02,
+            "y": 570.03
+          },
+          "pixel_delta": 5.97999999999999
+        },
+        {
+          "id": 16,
+          "C": {
+            "id": 16,
+            "state": "visible",
+            "x": 251.0,
+            "y": 612.0
+          },
+          "B": {
+            "id": 16,
+            "state": "visible",
+            "x": 245.93,
+            "y": 605.3
+          },
+          "pixel_delta": 6.7000000000000455
+        },
+        {
+          "id": 17,
+          "C": {
+            "id": 17,
+            "state": "visible",
+            "x": 160.0,
+            "y": 606.0
+          },
+          "B": {
+            "id": 17,
+            "state": "visible",
+            "x": 158.3,
+            "y": 611.38
+          },
+          "pixel_delta": 5.3799999999999955
+        },
+        {
+          "id": 1,
+          "C": {
+            "id": 1,
+            "state": "visible",
+            "x": 246.0,
+            "y": 438.0
+          },
+          "B": {
+            "id": 1,
+            "state": "visible",
+            "x": 251.39,
+            "y": 435.76
+          },
+          "pixel_delta": 5.389999999999986
+        },
+        {
+          "id": 3,
+          "C": {
+            "id": 3,
+            "state": "outside",
+            "x": null,
+            "y": null
+          },
+          "B": {
+            "id": 3,
+            "state": "visible",
+            "x": 251.21,
+            "y": 423.4
+          },
+          "pixel_delta": null
+        },
+        {
+          "id": 5,
+          "C": {
+            "id": 5,
+            "state": "outside",
+            "x": null,
+            "y": null
+          },
+          "B": {
+            "id": 5,
+            "state": "occluded",
+            "x": 253.65,
+            "y": 416.13
+          },
+          "pixel_delta": null
+        },
+        {
+          "id": 6,
+          "C": {
+            "id": 6,
+            "state": "visible",
+            "x": 305.0,
+            "y": 466.0
+          },
+          "B": {
+            "id": 6,
+            "state": "visible",
+            "x": 301.09,
+            "y": 453.3
+          },
+          "pixel_delta": 12.699999999999989
+        },
+        {
+          "id": 7,
+          "C": {
+            "id": 7,
+            "state": "visible",
+            "x": 240.0,
+            "y": 470.0
+          },
+          "B": {
+            "id": 7,
+            "state": "visible",
+            "x": 252.0,
+            "y": 455.0
+          },
+          "pixel_delta": 15.0
+        },
+        {
+          "id": 9,
+          "C": {
+            "id": 9,
+            "state": "visible",
+            "x": 219.0,
+            "y": 500.0
+          },
+          "B": {
+            "id": 9,
+            "state": "visible",
+            "x": 229.14,
+            "y": 489.09
+          },
+          "pixel_delta": 10.910000000000025
+        },
+        {
+          "id": 10,
+          "C": {
+            "id": 10,
+            "state": "visible",
+            "x": 281.0,
+            "y": 537.0
+          },
+          "B": {
+            "id": 10,
+            "state": "visible",
+            "x": 277.96,
+            "y": 528.12
+          },
+          "pixel_delta": 8.879999999999995
+        },
+        {
+          "id": 11,
+          "C": {
+            "id": 11,
+            "state": "visible",
+            "x": 204.0,
+            "y": 523.0
+          },
+          "B": {
+            "id": 11,
+            "state": "visible",
+            "x": 207.3,
+            "y": 514.55
+          },
+          "pixel_delta": 8.450000000000045
+        },
+        {
+          "id": 12,
+          "C": {
+            "id": 12,
+            "state": "occluded",
+            "x": 285.0,
+            "y": 551.0
+          },
+          "B": {
+            "id": 12,
+            "state": "visible",
+            "x": 286.55,
+            "y": 543.43
+          },
+          "pixel_delta": 7.57000000000005
+        },
+        {
+          "id": 13,
+          "C": {
+            "id": 13,
+            "state": "occluded",
+            "x": 234.0,
+            "y": 549.0
+          },
+          "B": {
+            "id": 13,
+            "state": "visible",
+            "x": 231.1,
+            "y": 527.54
+          },
+          "pixel_delta": 21.460000000000036
+        },
+        {
+          "id": 14,
+          "C": {
+            "id": 14,
+            "state": "visible",
+            "x": 269.0,
+            "y": 580.0
+          },
+          "B": {
+            "id": 14,
+            "state": "visible",
+            "x": 258.85,
+            "y": 579.91
+          },
+          "pixel_delta": 10.149999999999977
+        }
+      ]
+    },
+    {
+      "image": "d22_wa20.jpg",
+      "seat": "S5",
+      "C_count": 1,
+      "B_count": 1,
+      "results": {
+        "state_accuracy": 0.8823529411764706,
+        "state_support": 17,
+        "visible_pck": 0.42857142857142855,
+        "visible_support": 14,
+        "occluded_pck": 0.5,
+        "occluded_support": 2
+      },
+      "differences": [
+        {
+          "id": 15,
+          "C": {
+            "id": 15,
+            "state": "visible",
+            "x": 669.0,
+            "y": 473.0
+          },
+          "B": {
+            "id": 15,
+            "state": "visible",
+            "x": 649.76,
+            "y": 448.93
+          },
+          "pixel_delta": 24.069999999999993
+        },
+        {
+          "id": 17,
+          "C": {
+            "id": 17,
+            "state": "visible",
+            "x": 674.0,
+            "y": 513.0
+          },
+          "B": {
+            "id": 17,
+            "state": "visible",
+            "x": 670.69,
+            "y": 501.95
+          },
+          "pixel_delta": 11.050000000000011
+        },
+        {
+          "id": 4,
+          "C": {
+            "id": 4,
+            "state": "outside",
+            "x": null,
+            "y": null
+          },
+          "B": {
+            "id": 4,
+            "state": "occluded",
+            "x": 731.47,
+            "y": 286.64
+          },
+          "pixel_delta": null
+        },
+        {
+          "id": 5,
+          "C": {
+            "id": 5,
+            "state": "visible",
+            "x": 655.0,
+            "y": 279.0
+          },
+          "B": {
+            "id": 5,
+            "state": "visible",
+            "x": 661.42,
+            "y": 279.29
+          },
+          "pixel_delta": 6.419999999999959
+        },
+        {
+          "id": 6,
+          "C": {
+            "id": 6,
+            "state": "visible",
+            "x": 715.0,
+            "y": 330.0
+          },
+          "B": {
+            "id": 6,
+            "state": "visible",
+            "x": 712.57,
+            "y": 324.16
+          },
+          "pixel_delta": 5.839999999999975
+        },
+        {
+          "id": 7,
+          "C": {
+            "id": 7,
+            "state": "visible",
+            "x": 633.0,
+            "y": 326.0
+          },
+          "B": {
+            "id": 7,
+            "state": "visible",
+            "x": 643.58,
+            "y": 322.46
+          },
+          "pixel_delta": 10.580000000000041
+        },
+        {
+          "id": 9,
+          "C": {
+            "id": 9,
+            "state": "visible",
+            "x": 624.0,
+            "y": 373.0
+          },
+          "B": {
+            "id": 9,
+            "state": "visible",
+            "x": 616.13,
+            "y": 372.49
+          },
+          "pixel_delta": 7.8700000000000045
+        },
+        {
+          "id": 10,
+          "C": {
+            "id": 10,
+            "state": "visible",
+            "x": 744.0,
+            "y": 400.0
+          },
+          "B": {
+            "id": 10,
+            "state": "visible",
+            "x": 746.71,
+            "y": 393.94
+          },
+          "pixel_delta": 6.060000000000002
+        },
+        {
+          "id": 13,
+          "C": {
+            "id": 13,
+            "state": "occluded",
+            "x": 652.0,
+            "y": 428.0
+          },
+          "B": {
+            "id": 13,
+            "state": "visible",
+            "x": 625.28,
+            "y": 413.54
+          },
+          "pixel_delta": 26.720000000000027
+        },
+        {
+          "id": 16,
+          "C": {
+            "id": 16,
+            "state": "visible",
+            "x": 804.0,
+            "y": 514.0
+          },
+          "B": {
+            "id": 16,
+            "state": "visible",
+            "x": 801.46,
+            "y": 507.81
+          },
+          "pixel_delta": 6.189999999999998
+        }
+      ]
+    }
+  ]
+}
